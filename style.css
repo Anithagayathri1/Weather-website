@@ -1,0 +1,73 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-color: #f0f4f8;
+  transition: background 0.5s ease-in-out;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-image: url('images/pexels-fotios-photos-1107717.jpg');
+}
+
+.container {
+  background-color: rgba(216, 199, 97, 0.85);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+button {
+  margin-left: 8px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #0078d7;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+.forecast {
+  margin-top: 15px;
+}
+
+.forecast-day {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 12px;
+  margin: 5px;
+  padding: 8px;
+  display: inline-block;
+  width: 80px;
+}
+
+.dark-mode .forecast-day {
+  background: rgba(50, 50, 50, 0.8);
+}
